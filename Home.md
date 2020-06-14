@@ -6,7 +6,7 @@ Welcome to the CBM-Prg-Studio wiki!
 The configuration will be in two parts. There'll be a 'global' config on the options form for setting things like the java binaries and kickass location. There should also be a project configuration page (a bit like the current project settings form) for setting project specific stuff, like the location and contents of the kickass config file etc.
 
 ## Output
-Currently the output is just sent to the output window, so we'll need a way to split up kick's output to send it to the proper output/error/warning tab. Does kick even have warnings?
+Currently the output is just sent to the output window, so we'll need a way to split up kick's output to send it to the proper output/error/warning tab. 
 
 ## Syntax highlighting
 This is just a regex expression so it'll be easy to add.
